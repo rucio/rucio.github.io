@@ -34,6 +34,7 @@ build_site:
     - cp -r assets site-build/
     - cp -r images site-build/
     - cp -r 2026 site-build/
+    - cp -r pow site-build/
     - cp *.html site-build/
   artifacts:
     paths:
