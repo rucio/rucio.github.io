@@ -2012,6 +2012,39 @@ pre code {
 
 /* Section/Article */
 
+#publications nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5em 1.5em;
+}
+
+#publications section[id] {
+	/* Leave room for the fixed CERN toolbar and site header. */
+	scroll-margin-top: calc(40px + 6em);
+}
+
+#publications nav,
+#publications ul {
+	color: #102f35;
+	text-wrap: pretty;
+}
+
+#publications ul {
+	font-size: 0.9em;
+	letter-spacing: 0.025em;
+	line-height: 1.6;
+	text-align: left;
+}
+
+#publications li + li {
+	margin-top: 0.75em;
+}
+
+#publications a {
+	overflow-wrap: anywhere;
+}
+
 section.bibtex,
 article.bibtex {
 	text-align: left;
