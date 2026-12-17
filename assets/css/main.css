@@ -2056,19 +2056,6 @@ pre code {
 	overflow-wrap: anywhere;
 }
 
-section.bibtex,
-article.bibtex {
-	text-align: left;
-	overflow: auto;
-	border: 1px solid white;
-	padding: 10px;
-}
-
-section.bibtex pre,
-article.bibtex pre {
-	margin: 0;
-}
-
 section.special,
 article.special {
 	text-align: center;
