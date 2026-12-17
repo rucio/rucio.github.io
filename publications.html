@@ -4,12 +4,12 @@
     html5up.net | @ajlkn
     Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
   -->
-<html>
+<html lang="en-GB">
 
 <head>
   <title>Rucio - Scientific Data Management :: Publications</title>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="assets/css/main.css" />
   <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
   <link rel="me" href="https://fosstodon.org/@rucio" />
@@ -27,11 +27,16 @@
       <div class="inner">
         <header class="major">
           <h2>Publications</h2>
-          <p>The architecture, design, concepts, implementation, and operational experience of Rucio is backed by a
-            number of peer-reviewed publications, including journal articles, conference proceedings, and doctoral
-            theses.</p>
+          <p>These publications describe the design and development of Rucio and how scientific collaborations
+            use it to manage their data.</p>
+          <nav aria-label="Publication sections">
+            <a href="#citation">Recommended citation</a>
+            <a href="#theses">Theses</a>
+            <a href="#papers">Journal articles and proceedings</a>
+            <a href="#applications">Applications and operational experience</a>
+          </nav>
         </header>
-        <section class="bottom-margin">
+        <section id="citation" class="bottom-margin">
           <h2>Recommended for citation</h2>
           <p>Martin Barisits, Thomas Beermann, Frank Berghaus, Brian Bockelman, Joaquin Bogado, David Cameron, Dimitrios
             Christidis, Diego Ciangottini, Gancho Dimitrov, Markus Elsing, Vincent Garonne, Alessandro di Girolamo, Luc
@@ -51,8 +56,8 @@
          {Guenther}, Jaroslav and {Javurek}, Tomas and {Kuhn}, Dietmar and
          {Lassnig}, Mario and {Lopez}, Fernando and {Magini}, Nicolo and
          {Molfetas}, Angelos and {Nairz}, Armin and {Ould-Saada}, Farid and
-         {Prenner}, Stefan and {Serfon}, Cedric and {Stewart}, Graeme and {Vaand
-        ering}, Eric and {Vasileva}, Petya and {Vigne}, Ralph and
+         {Prenner}, Stefan and {Serfon}, Cedric and {Stewart}, Graeme and
+         {Vaandering}, Eric and {Vasileva}, Petya and {Vigne}, Ralph and
          {Wegner}, Tobias},
         title = "Rucio: Scientific Data Management",
       journal = "Computing and Software for Big Science",
@@ -69,35 +74,151 @@
 }</pre>
           </section>
         </section>
-        <section>
-          <h2>Doctoral and Master's Theses</h2>
-          <ul style="font-size:small;text-align:left;">
-            <li>Wegner Tobias, <em>Advanced cloud bursting methods with large data volumes</em>, Dissertation,
-              University of Wuppertal, Germany, 2023</li>
-            <li>Begy Volodimir, <em>Heuristic model for selection of data access profiles</em>, Dissertation, University
-              of Vienna, Austria, <em>ongoing</em></li>
-            <li>Bogado Joaquin, <em>Modelling queuing and transfer times for wide-area transfers</em>, Dissertation,
-              University of La Plata, Argentina, 2021</li>
-            <li>Prenner Stefan, <em>Intelligent Prefetching for a Grid Enabled Distributed System</em>, Master's Thesis,
+
+        <section id="theses">
+          <h2>Doctoral and master’s theses</h2>
+          <ul>
+            <li>Muhammad Arslan Tariq, <a href="https://orbilu.uni.lu/handle/10993/69680">
+              <em>Unified Data Transfer and Ingestion for the Computing Continuum</em></a>, Doctoral thesis,
+              University of Luxembourg, Luxembourg, 2026</li>
+            <li>Federico Lamperti, <a href="https://www.politesi.polimi.it/handle/10589/234426">
+              <em>Rucio: modeling and analyzing system performance in large-scale data management</em></a>, Master’s
+              thesis, Politecnico di Milano, Italy, 2025</li>
+            <li>Valeria Maria Fortina, <a href="https://www.politesi.polimi.it/handle/10589/222814">
+              <em>Rucio: A Comprehensive Solution for Managing Data in a Health Data Lake</em></a>, Master’s thesis,
+              Politecnico di Milano, Italy, 2024</li>
+            <li>Volodimir Begy, <a href="https://utheses.univie.ac.at/detail/72921">
+              <em>On modeling, simulation and optimization of data access profiles in data-intensive systems</em></a>,
+              Doctoral thesis, University of Vienna, Austria, 2024</li>
+            <li>Anil Panta, <a href="https://egrove.olemiss.edu/etd/2705/">
+              <em>CP Asymmetry Measurement in Ξ<sub>c</sub><sup>+</sup> → Σ<sup>+</sup>π<sup>+</sup>π<sup>−</sup> and
+              Distributed Computing Development at Belle II</em></a>, Doctoral thesis, University of Mississippi, USA,
+              2023</li>
+            <li>Tobias Wegner, <a href="https://elekpub.bib.uni-wuppertal.de/ubwhs/content/titleinfo/7139601">
+              <em>Data-driven integration models for commercial cloud storage: application and evaluation in the ATLAS
+              experiment</em></a>, Doctoral thesis, University of Wuppertal, Germany, 2023</li>
+            <li>Joaquín Ignacio Bogado García, <a href="https://sedici.unlp.edu.ar/handle/10915/130266">
+              <em>Modelling large-scale scientific data transfers</em></a>, Doctoral thesis, Universidad Nacional de
+              La Plata, Argentina, 2021</li>
+            <li>Stefan Prenner, <em>Intelligent Prefetching for a Grid Enabled Distributed System</em>, Master’s thesis,
               Technical University of Vienna, Austria, 2019</li>
-            <li>Beermann Thomas, <em>A popularity prediction and dynamic data replication study for the ATLAS
-                distributed data management</em>, Dissertation, University of Wuppertal, Germany, 2017</li>
-            <li>Barisits Martin, <em>Hybrid simulation models for data-intensive systems</em>, Dissertation, Technical
+            <li>Thomas Beermann, <em>A popularity prediction and dynamic data replication study for the ATLAS
+                distributed data management</em>, Doctoral thesis, University of Wuppertal, Germany, 2017</li>
+            <li>Martin Barisits, <em>Hybrid simulation models for data-intensive systems</em>, Doctoral thesis, Technical
               University of Vienna, Austria, 2017</li>
-            <li>Lassnig Mario, <em>Workload modelling for data-intensive systems</em>, Dissertation, University of
+            <li>Mario Lassnig, <em>Workload modelling for data-intensive systems</em>, Doctoral thesis, University of
               Innsbruck, Austria, 2014</li>
-            <li>Branco Miguel, <em>Distributed data management for large scale applications</em>, Dissertation,
+            <li>Miguel Branco, <em>Distributed data management for large scale applications</em>, Doctoral thesis,
               University of Southampton, UK, 2009</li>
           </ul>
         </section>
 
-        <section>
-          <h2>Proceedings</h2>
-          <ul style="font-size:small;text-align:left;">
+        <section id="papers">
+          <h2>Journal articles and proceedings</h2>
+          <ul>
+            <li>Parra-Royón et al., <a href="https://doi.org/10.12688/openreseurope.22118.3">
+              <em>Towards a sustainable astronomical data infrastructure: Optimising linking data from the Rucio
+              datalake to the users areas within the SKA Regional Centres Network</em></a>, Open Research Europe 6,
+              18, version 3, 2026</li>
+            <li>Bonnarel et al., <a href="https://doi.org/10.26624/xptj8476">
+              <em>Prototyping Access From Visualisation Tools to SKA Science Images and Cubes Stored in a Rucio Data
+              Lake Through IVOA Discovery and Access Services</em></a>, ADASS XXXIII, ASP Conf. Ser. 541, 72–76,
+              2026</li>
+            <li>Konak and Petrosyan, <a href="https://doi.org/10.1134/S1547477126700755">
+              <em>Monitoring of the SPD Data Management System</em></a>, Physics of Particles and Nuclei Letters 23,
+              690–694, 2026</li>
+            <li>Konak and Petrosyan, <a href="https://doi.org/10.1134/S1063779626700322">
+              <em>SPD Data Management</em></a>, Physics of Particles and Nuclei 57, 624–626, 2026</li>
+            <li>González Labrador and Barisits, <a href="https://doi.org/10.1051/epjconf/202533701068">
+              <em>Advancing Large-Scale Scientific Collaborations with Rucio</em></a>, EPJ Web of Conferences 337,
+              01068, 2025</li>
+            <li>Yuan, <a href="https://doi.org/10.1051/epjconf/202533701195">
+              <em>DUNE Rucio development and monitoring</em></a>, EPJ Web of Conferences 337, 01195, 2025</li>
+            <li>Lavezzi et al., <a href="https://doi.org/10.1051/epjconf/202533701205">
+              <em>Distributed Data Management with Rucio for the Einstein Telescope</em></a>, EPJ Web of Conferences
+              337, 01205, 2025</li>
+            <li>Arora et al., <a href="https://doi.org/10.1051/epjconf/202533701208">
+              <em>Data Movement Manager (DMM) for the SENSE-Rucio Interoperation Prototype</em></a>, EPJ Web of
+              Conferences 337, 01208, 2025</li>
+            <li>Hasan et al., <a href="https://doi.org/10.22323/1.501.0672">
+              <em>Prototyping a Bulk Data Management System for CTAO with Rucio</em></a>, PoS(ICRC2025), 672,
+              2025</li>
+            <li>Konak and Petrosyan, <a href="https://doi.org/10.1134/S1547477125701055">
+              <em>The First Experience of Using Rucio to Manage SPD Data</em></a>, Physics of Particles and Nuclei
+              Letters 22, 1041–1043, 2025</li>
+            <li>Parra-Royón et al., <a href="https://doi.org/10.26624/oglb8957">
+              <em>Integration of Storage Endpoints into a Rucio Data Lake, as an Activity to Prototype a SKA Regional
+              Centres Network</em></a>, ADASS XXXII, ASP Conf. Ser. 538, 344–347, 2025</li>
+            <li>Hernandez et al., <a href="https://doi.org/10.1051/epjconf/202533701129">
+              <em>Data Movement Model for the Vera C. Rubin Observatory</em></a>, EPJ Web of Conferences 337, 01129,
+              2025</li>
+            <li>Hanushevsky et al., <a href="https://doi.org/10.1051/epjconf/202533701138">
+              <em>A Tape RSE for Extremely Large Data Collection Backups</em></a>, EPJ Web of Conferences 337, 01138,
+              2025</li>
+            <li>Öztürk et al., <a href="https://doi.org/10.1051/epjconf/202533701151">
+              <em>Recent Experience with the CMS Data Management System</em></a>, EPJ Web of Conferences 337, 01151,
+              2025</li>
+            <li>Hsu et al., <a href="https://doi.org/10.1145/3731599.3767370">
+              <em>Data Management System Analysis for Distributed Computing Workloads</em></a>, SC ’25 Workshops,
+              279–289, 2025</li>
+            <li>Barisits et al., <a href="https://doi.org/10.1051/epjconf/202429501030">
+              <em>Extending Rucio with modern cloud storage support</em></a>, EPJ Web of Conferences 295, 01030,
+              2024</li>
+            <li>Serfon et al., <a href="https://doi.org/10.1051/epjconf/202429501025">
+              <em>Integration of Rucio Metadata in Belle II</em></a>, EPJ Web of Conferences 295, 01025, 2024</li>
+            <li>Balcas et al., <a href="https://doi.org/10.1051/epjconf/202429501009">
+              <em>Automated Network Services for Exascale Data Movement</em></a>, EPJ Web of Conferences 295, 01009,
+              2024</li>
+            <li>Konak and Petrosyan, <a href="https://doi.org/10.1134/S106377962403050X">
+              <em>Scientific Data Management System for the SPD Experiment</em></a>, Physics of Particles and Nuclei
+              55, 609–611, 2024</li>
+            <li>Zhang et al., <a href="https://doi.org/10.22323/1.434.0027">
+              <em>Distributed Data Management System at IHEP</em></a>, PoS(ISGC&amp;HEPiX2023), 027, 2023</li>
+            <li>Tariq et al., <a href="https://doi.org/10.1109/BigData59044.2023.10386254">
+              <em>Towards Unified Data Ingestion and Transfer for the Computing Continuum</em></a>, IEEE Big Data,
+              1978–1981, 2023</li>
+            <li>Bogado et al., <a href="https://doi.org/10.1007/s41781-022-00084-4">
+              <em>Modelling Large-Scale Scientific Data Transfers</em></a>, Computing and Software for Big Science 6,
+              12, 2022</li>
+            <li>Guiang et al., <a href="https://doi.org/10.1145/3491418.3535134">
+              <em>Integrating End-to-End Exascale SDN into the LHC Data Distribution Cyberinfrastructure</em></a>,
+              PEARC ’22, 1–4, 2022</li>
+            <li>Barisits et al., <a href="https://doi.org/10.1051/epjconf/202125102030">
+              <em>Experience with Rucio in the wider HEP community</em></a>, EPJ Web of Conferences 251, 02030,
+              2021</li>
+            <li>Serfon et al., <a href="https://doi.org/10.1051/epjconf/202125102057">
+              <em>Integration of Rucio in Belle II</em></a>, EPJ Web of Conferences 251, 02057, 2021</li>
+            <li>Serfon et al., <a href="https://doi.org/10.1051/epjconf/202125102026">
+              <em>The Rucio File Catalog in DIRAC implemented for Belle II</em></a>, EPJ Web of Conferences 251,
+              02026, 2021</li>
+            <li>Lassnig et al., <a href="https://doi.org/10.1051/epjconf/202024511006">
+              <em>Rucio beyond ATLAS: experiences from Belle II, CMS, DUNE, EISCAT3D, LIGO/VIRGO, SKA, XENON</em></a>,
+              EPJ Web of Conferences 245, 11006, 2020</li>
+            <li>Vaandering, <a href="https://doi.org/10.1051/epjconf/202024504033">
+              <em>Transitioning CMS to Rucio Data Managment</em></a>, EPJ Web of Conferences 245, 04033, 2020</li>
+            <li>Busse-Grawitz et al., <a href="https://doi.org/10.1051/epjconf/202024507022">
+              <em>The NOTED software tool-set improves efficient network utilization for Rucio data transfers via
+              FTS</em></a>, EPJ Web of Conferences 245, 07022, 2020</li>
+            <li>Wu et al., <a href="https://doi.org/10.1109/INDIS51933.2020.00009">
+              <em>ROBIN (RuciO/BIgData Express/SENSE) A Next-Generation High-Performance Data Service
+              Platform</em></a>, IEEE/ACM INDIS, 33–44, 2020</li>
+            <li>Padolski et al., <a href="https://doi.org/10.1051/epjconf/202024504007">
+              <em>Distributed data management on Belle II</em></a>, EPJ Web of Conferences 245, 04007, 2020</li>
             <li>Lassnig, Barisits, Christidis, <em>Experiences in Exascale Scientific Data Management</em>, IEEE
               Computer Society, Data Engineering Bulletin 43:1, 2020</li>
-            <li>Barisits, Beermann, Garonne, Javurek, Lassnig, Serfon, <em>The ATLAS Data Management System Rucio:
-                Supporting LHC Run-2 and beyond</em>, ACAT, Seattle, 2017</li>
+            <li>Barisits et al., <a href="https://doi.org/10.1051/epjconf/201921404054">
+              <em>Evolution of the open-source data management system Rucio for LHC Run-3 and beyond ATLAS</em></a>,
+              EPJ Web of Conferences 214, 04054, 2019</li>
+            <li>Maier et al., <a href="https://doi.org/10.1051/epjconf/201921404025">
+              <em>Performance and impact of dynamic data placement in ATLAS</em></a>, EPJ Web of Conferences 214,
+              04025, 2019</li>
+            <li>Berghaus et al., <a href="https://doi.org/10.1051/epjconf/201921407009">
+              <em>Integrating a dynamic data federation into the ATLAS distributed data management system</em></a>,
+              EPJ Web of Conferences 214, 07009, 2019</li>
+            <li>Barisits, Beermann, Garonne, Javurek, Lassnig, Serfon,
+              <a href="https://doi.org/10.1088/1742-6596/1085/3/032030">
+              <em>The ATLAS Data Management System Rucio: Supporting LHC Run-2 and beyond</em></a>, ACAT 2017,
+              Seattle, Journal of Physics: Conference Series 1085, 032030, 2018</li>
             <li>Barisits, Kuehn, Lassnig, <em>A hybrid simulation model for data grids</em>, 16th IEEE/ACM International
               Symposium on Cluster, Cloud and Grid Computing (CCGrid), Cartagena, Colombia, 2016</li>
             <li>Lassnig, Toler, Vamosi, Bogado, <em>Machine learning of network metrics in ATLAS Distributed Data
@@ -124,28 +245,41 @@
                 interface</em>, CHEP, Okinawa, 2015</li>
             <li>Barisits, Serfon, et al., <em>Resource control in ATLAS distributed data management: Rucio Accounting
                 and Quotas</em>, CHEP, Okinawa, 2015</li>
-            <li>Beermann, Maettig, Stewart, Lassnig, et al., <em>Popularity Prediction Tool for ATLAS Distributed Data
-                Management</em>, 11th International Symposium on Grids and Clouds (ISGC), Taipei, Taiwan, 2014</li>
-            <li>Stewart, Garonne, Lassnig, Molfetas, et al., <em>Advances in service and operations for ATLAS data
-                managmeent</em>, ACAT, London, 2014</li>
+            <li>Beermann, Stewart and Maettig, <a href="https://doi.org/10.22323/1.210.0004">
+              <em>A Popularity Based Prediction and Data Redistribution Tool for ATLAS Distributed Data
+              Management</em></a>, PoS(ISGC2014), 004, 2014</li>
             <li>Serfon, et al. <em>Rucio, the next-generation Data Management system in ATLAS</em>, ICHEP, Valencia,
               2014</li>
-            <li>Lassnig, et al., <em>The ATLAS data management software engineering process</em>, CHEP, Amsterdam, 2014
-            </li>
-            <li>Vigne, Schikuta, et al., <em>DDM Workload Emulation</em>, CHEP, Amsterdam, 2014</li>
-            <li>Lassnig, van Dongen, et al., <em>The DMLite Rucio Plugin: ATLAS data in a filesystem</em>, CHEP,
-              Amsterdam, 2014</li>
-            <li>Garonne, Vigne, Stewart, Barisits, Beermann, Lassnig, Serfon, Goossens, Nairz, <em>Rucio – The next
-                generation of large scale distributed system for ATLAS Data Management</em>, CHEP, Amsterdam, 2014</li>
-            <li>Serfon, Garonne, et al., <em>ATLAS DQ2 to Rucio renaming infrastructure</em>, CHEP, Amsterdam, 2014</li>
-            <li>Beermann, Maettig, Stewart, Lassnig, et al., <em>Popularity Prediction Tool for ATLAS Distributed Data
-                Management</em>, CHEP, Amsterdam, 2014</li>
-            <li>Barisits, Serfon, Garonne, Lassnig, et al., <em>ATLAS Replica Management in Rucio: Replication Rules and
-                Subscriptions</em>, CHEP, Amsterdam, 2014</li>
-            <li>Dimitrov, Maeno, Garonne, <em>Next generation database relational solutions for ATLAS distributed
-                computing</em>, CHEP, Amsterdam, 2014</li>
+            <li>Lassnig, et al., <a href="https://doi.org/10.1088/1742-6596/513/5/052017">
+              <em>The ATLAS data management software engineering process</em></a>, CHEP 2013, Amsterdam, Journal of
+              Physics: Conference Series 513, 052017, 2014</li>
+            <li>Vigne, Schikuta, et al., <a href="https://doi.org/10.1088/1742-6596/513/4/042048">
+              <em>DDM Workload Emulation</em></a>, CHEP 2013, Amsterdam, Journal of Physics: Conference Series 513,
+              042048, 2014</li>
+            <li>Lassnig, van Dongen, et al., <a href="https://doi.org/10.1088/1742-6596/513/4/042030">
+              <em>The DMLite Rucio Plugin: ATLAS data in a filesystem</em></a>, CHEP 2013, Amsterdam, Journal of
+              Physics: Conference Series 513, 042030, 2014</li>
+            <li>Garonne, Vigne, Stewart, Barisits, Beermann, Lassnig, Serfon, Goossens, Nairz,
+              <a href="https://doi.org/10.1088/1742-6596/513/4/042021">
+              <em>Rucio – The next generation of large scale distributed system for ATLAS Data Management</em></a>,
+              CHEP 2013, Amsterdam, Journal of Physics: Conference Series 513, 042021, 2014</li>
+            <li>Serfon, Garonne, et al., <a href="https://doi.org/10.1088/1742-6596/513/4/042008">
+              <em>ATLAS DQ2 to Rucio renaming infrastructure</em></a>, CHEP 2013, Amsterdam, Journal of Physics:
+              Conference Series 513, 042008, 2014</li>
+            <li>Beermann, Maettig, Stewart, Lassnig, et al., <a href="https://doi.org/10.1088/1742-6596/513/4/042004">
+              <em>Popularity Prediction Tool for ATLAS Distributed Data Management</em></a>, CHEP 2013, Amsterdam,
+              Journal of Physics: Conference Series 513, 042004, 2014</li>
+            <li>Barisits, Serfon, Garonne, Lassnig, et al., <a href="https://doi.org/10.1088/1742-6596/513/4/042003">
+              <em>ATLAS Replica Management in Rucio: Replication Rules and Subscriptions</em></a>, CHEP 2013,
+              Amsterdam, Journal of Physics: Conference Series 513, 042003, 2014</li>
+            <li>Dimitrov, Maeno, Garonne, <a href="https://doi.org/10.1088/1742-6596/513/4/042012">
+              <em>Next generation database relational solutions for ATLAS distributed computing</em></a>, CHEP 2013,
+              Amsterdam, Journal of Physics: Conference Series 513, 042012, 2014</li>
             <li>Garonne, Lassnig, Barisits, Beermann, et al., <em>The ATLAS Distributed Data Management System and
                 Database</em>, Workshop on Extremely Large Databases (XLDB), Geneva, Switzerland, 2013</li>
+            <li>Stewart, Garonne, Lassnig, Molfetas, et al., <a href="https://doi.org/10.1088/1742-6596/368/1/012005">
+              <em>Advances in service and operations for ATLAS data management</em></a>, ACAT 2011, London, Journal of
+              Physics: Conference Series 368, 012005, 2012</li>
             <li>Barisits, Lassnig, et al., <em>Simulating the ATLAS Distributed Data Management System</em>, CHEP, New
               York, 2012</li>
             <li>Beermann, Molfetas, Lassnig, et al., <em>The ATLAS DDM Tracer monitoring framework</em>, CHEP, New York,
@@ -186,6 +320,56 @@
               2006</li>
             <li>Branco, <em>Don Quijote - Data Management for the ATLAS Automatic Production System</em>, CHEP,
               Interlaken, 2004</li>
+          </ul>
+        </section>
+
+        <section id="applications">
+          <h2>Applications and operational experience</h2>
+          <ul>
+            <li>ATLAS Collaboration, <a href="https://doi.org/10.1140/epjc/s10052-024-13701-w">
+              <em>Software and computing for Run 3 of the ATLAS experiment at the LHC</em></a>, The European Physical
+              Journal C 85, 234, 2025</li>
+            <li>McNab and Brew, <a href="https://doi.org/10.1051/epjconf/202533701216">
+              <em>Just-in-time workflow management for DUNE</em></a>, EPJ Web of Conferences 337, 01216, 2025</li>
+            <li>Gonzalez Lopez et al., <a href="https://doi.org/10.1051/epjconf/202533701051">
+              <em>Cold data support for the CERN Open Data Portal</em></a>, EPJ Web of Conferences 337, 01051,
+              2025</li>
+            <li>Wissing et al., <a href="https://doi.org/10.1051/epjconf/202533701185">
+              <em>Data Challenge 2024 – CMS Activities</em></a>, EPJ Web of Conferences 337, 01185, 2025</li>
+            <li>García García et al., <a href="https://doi.org/10.1051/epjconf/202533701018">
+              <em>Data discovery, analysis and reproducibility in Virtual Research Environments</em></a>, EPJ Web of
+              Conferences 337, 01018, 2025</li>
+            <li>Timm, <a href="https://doi.org/10.1051/epjconf/202429501046">
+              <em>Scale tests of the new DUNE data pipeline</em></a>, EPJ Web of Conferences 295, 01046, 2024</li>
+            <li>Gazzarrini et al., <a href="https://doi.org/10.1051/epjconf/202429508023">
+              <em>The Virtual Research Environment: A multi-science analysis platform</em></a>, EPJ Web of Conferences
+              295, 08023, 2024</li>
+            <li>Würthwein et al., <a href="https://doi.org/10.1109/XLOOP56614.2022.00008">
+              <em>Managed Network Services for Exascale Data Movement Across Large Global Scientific
+              Collaborations</em></a>, IEEE XLOOP, 16–19, 2022</li>
+            <li>Di Maria et al., <a href="https://doi.org/10.1051/epjconf/202125102056">
+              <em>ESCAPE Data Lake: Next-generation management of cross-discipline Exabyte-scale scientific
+              data</em></a>, EPJ Web of Conferences 251, 02056, 2021</li>
+            <li>Bockelman et al., <a href="https://doi.org/10.1051/epjconf/202125102028">
+              <em>WLCG Token Usage and Discovery</em></a>, EPJ Web of Conferences 251, 02028, 2021</li>
+            <li>Bockelman et al., <a href="https://doi.org/10.1051/epjconf/202024503001">
+              <em>WLCG Authorisation from X.509 to Tokens</em></a>, EPJ Web of Conferences 245, 03001, 2020</li>
+            <li>Barisits et al., <a href="https://doi.org/10.1051/epjconf/202024504035">
+              <em>ATLAS Data Carousel</em></a>, EPJ Web of Conferences 245, 04035, 2020</li>
+            <li>Barisits et al., <a href="https://doi.org/10.1051/epjconf/201921404020">
+              <em>The Data Ocean Project: An ATLAS and Google R&amp;D collaboration</em></a>, EPJ Web of Conferences
+              214, 04020, 2019</li>
+            <li>Ahlin et al., <a href="https://doi.org/10.1051/epjconf/201921403015">
+              <em>The XENON1T Data Distribution and Processing Scheme</em></a>, EPJ Web of Conferences 214, 03015,
+              2019</li>
+            <li>Bockelman et al., <a href="https://doi.org/10.1051/epjconf/201921404045">
+              <em>Bootstrapping a New LHC Data Transfer Ecosystem</em></a>, EPJ Web of Conferences 214, 04045,
+              2019</li>
+            <li>Bogado et al., <a href="https://doi.org/10.1109/eScience.2018.00081">
+              <em>Modelling high-energy physics data transfers</em></a>, IEEE eScience, 334–335, 2018</li>
+            <li>Dimitrov, <a href="https://doi.org/10.1088/1742-6596/664/4/042010">
+              <em>The importance of having an appropriate relational data segmentation in ATLAS</em></a>, Journal of
+              Physics: Conference Series 664, 042010, 2015</li>
           </ul>
         </section>
       </div>
