@@ -2019,12 +2019,23 @@ pre code {
 	gap: 0.5em 1.5em;
 }
 
-#publications section[id] {
+#publications section[id],
+#publications h3[id] {
 	/* Leave room for the fixed CERN toolbar and site header. */
 	scroll-margin-top: calc(40px + 6em);
 }
 
+#publications nav span {
+	text-wrap: balance;
+}
+
+#publications h3 {
+	letter-spacing: 0.05em;
+	text-transform: none;
+}
+
 #publications nav,
+#publications h3,
 #publications ul {
 	color: #102f35;
 	text-wrap: pretty;
